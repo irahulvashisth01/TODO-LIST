@@ -1,777 +1,98 @@
 # 📝 TODO List — By Rahul Sharma
 
-A clean, modern, responsive **TODO List web application** built using **HTML5, CSS3, and Vanilla JavaScript**. The application helps users create, manage, complete, and delete daily tasks through a simple and intuitive interface.
+A clean, responsive **TODO List Web Application** built with **HTML5, CSS3, and Vanilla JavaScript**.
 
----
+## 🌐 Live Demo
 
-## 📌 Project Overview
+🚀 [Open Live Website](https://todo-list-beta-two-46.vercel.app/)
 
-**TODO List — By Rahul Sharma** is a lightweight frontend productivity application designed to demonstrate the practical implementation of modern web development concepts.
+💻 [GitHub Repository](https://github.com/irahulvashisth01/TODO-LIST)
 
-Users can add tasks, mark them as completed, delete individual tasks, and clear completed tasks. The application uses the browser's **LocalStorage API** to persist task data without requiring a backend server or database.
+## ✨ Features
 
-The project is suitable for:
+* ➕ Add tasks
+* ⌨️ Add tasks using Enter
+* ✅ Mark tasks completed/uncompleted
+* 🗑️ Delete tasks
+* 🧹 Clear completed tasks
+* 📊 Task counters
+* 💾 LocalStorage persistence
+* 📱 Fully responsive design
+* 📴 Works offline
+* 🎨 Modern and clean UI
 
-* 🎓 B.Tech / Engineering college projects
-* 💻 Frontend development practice
-* 📚 JavaScript learning
-* 🧑‍💻 Beginner web-development portfolios
-* 🚀 GitHub projects
+## 🛠️ Technologies
 
----
-
-## 👨‍💻 Developer
-
-**Name:** Rahul Sharma
-**Project:** TODO List
-**Technology:** HTML5, CSS3, JavaScript
-**Version:** 1.0.0
-**Status:** Completed
-
----
-
-# ✨ Features
-
-## 📝 Task Management
-
-### Add Tasks
-
-Users can enter a task in the input field and click **Add Task**.
-
-Example:
-
-```text
-Complete DBMS Assignment
-```
-
-### ⌨️ Press Enter to Add
-
-Users can also press the **Enter** key after entering a task instead of clicking the Add Task button.
-
-### ✅ Complete / Uncomplete Tasks
-
-Each task has a checkbox.
-
-When selected, the task is marked as completed and visually displayed with a strikethrough effect.
-
-Users can also uncheck a completed task to make it active again.
-
-### 🗑️ Delete Tasks
-
-Each task has a Delete button that allows users to remove individual tasks.
-
-### 🧹 Clear Completed
-
-The **Clear Completed** button removes all tasks that have already been completed.
-
----
-
-# 📊 Task Statistics
-
-The application displays useful task information, including:
-
-* Total number of tasks
-* Number of completed tasks
-
-Example:
-
-```text
-5 tasks
-3 completed
-```
-
-The statistics update automatically whenever the task list changes.
-
----
-
-# 💾 LocalStorage Persistence
-
-The application uses the browser's **LocalStorage API** to save tasks.
-
-This means tasks remain available after:
-
-* Refreshing the page
-* Closing the browser
-* Reopening the application
-
-No external database is required.
-
-Example LocalStorage data:
-
-```json
-[
-  {
-    "text": "Complete DBMS Assignment",
-    "done": false
-  },
-  {
-    "text": "Prepare FLA Notes",
-    "done": true
-  }
-]
-```
-
----
-
-# 📱 Responsive Design
-
-The application is designed to work across different screen sizes.
-
-### Supported Devices
-
-* 💻 Desktop
-* 🖥️ Laptop
-* 📱 Mobile
-* 📲 Tablet
-
-The layout automatically adapts to smaller screens for a better mobile experience.
-
----
-
-# 🎨 Modern User Interface
-
-The application includes:
-
-* Clean card-based layout
-* Modern typography
-* Rounded input fields
-* Responsive buttons
-* Hover effects
-* Completed-task styling
-* Empty-state message
-* Mobile-friendly layout
-* Professional color scheme
-* Simple and distraction-free interface
-
----
-
-# ⚡ Offline Capability
-
-The application is completely frontend-based.
-
-Once the project files are available locally, the application can run without an internet connection.
-
-```text
-HTML
-  ↓
-CSS
-  ↓
-JavaScript
-  ↓
-Browser LocalStorage
-```
-
-No API or online database is required.
-
----
-
-# 🛠️ Technologies Used
-
-| Technology           | Purpose                                |
-| -------------------- | -------------------------------------- |
-| **HTML5**            | Application structure                  |
-| **CSS3**             | Styling and responsive design          |
-| **JavaScript**       | Application logic and DOM manipulation |
-| **LocalStorage API** | Persistent task storage                |
-| **JSON**             | Task data serialization                |
-
-No external frameworks or libraries are required.
-
----
-
-# 📂 Project Structure
-
-```text
-Todo-List-By-Rahul-Sharma/
-│
-├── index.html
-│   └── Main application page
-│
-├── style.css
-│   └── Application styling and responsive design
-│
-├── script.js
-│   └── TODO List functionality
-│
-└── README.md
-    └── Project documentation
-```
-
----
-
-# 🚀 Installation & Setup
-
-## Method 1 — Run Directly in Browser
-
-No installation is required.
-
-### Step 1
-
-Download or clone the project.
-
-### Step 2
-
-Open the project folder:
-
-```text
-Todo-List-By-Rahul-Sharma/
-```
-
-### Step 3
-
-Double-click:
-
-```text
-index.html
-```
-
-### Step 4
-
-The TODO List will open in your default web browser.
-
----
-
-# 💻 Method 2 — Run Using VS Code
-
-Open the project folder in **Visual Studio Code**.
-
-```text
-File → Open Folder
-```
-
-Select:
-
-```text
-Todo-List-By-Rahul-Sharma
-```
-
-Open:
-
-```text
-index.html
-```
-
-You can either open it directly in a browser or use the **Live Server** extension.
-
----
-
-## 🔴 Using Live Server
-
-If Live Server is installed:
-
-1. Open `index.html`.
-2. Right-click inside the file.
-3. Select **Open with Live Server**.
-4. The application will launch in your browser.
-
----
-
-# ⚙️ How the Application Works
-
-The application follows a simple frontend workflow.
-
-```text
-User enters task
-       ↓
-Click Add Task / Press Enter
-       ↓
-JavaScript creates task object
-       ↓
-Task added to tasks array
-       ↓
-LocalStorage updated
-       ↓
-UI re-rendered
-       ↓
-Task displayed on screen
-```
-
-When the user refreshes the page:
-
-```text
-Page loads
-    ↓
-LocalStorage checked
-    ↓
-Saved tasks retrieved
-    ↓
-JSON converted into JavaScript data
-    ↓
-Tasks rendered
-```
-
----
-
-# 🧩 JavaScript Functions
-
-## `save()`
-
-The `save()` function stores the current task array in LocalStorage.
-
-```javascript
-function save() {
-    localStorage.setItem(
-        "rahulTodoTasks",
-        JSON.stringify(tasks)
-    );
-}
-```
-
----
-
-## `render()`
-
-The `render()` function updates the user interface.
-
-It:
-
-* Displays tasks
-* Updates completion status
-* Updates task counters
-* Displays the empty state
-* Creates Delete buttons
-* Creates task checkboxes
-
----
-
-## `addTask()`
-
-The `addTask()` function creates a new task.
-
-Basic workflow:
-
-```text
-Read input
-   ↓
-Remove unnecessary spaces
-   ↓
-Check whether input is empty
-   ↓
-Create task object
-   ↓
-Add task to array
-   ↓
-Save to LocalStorage
-   ↓
-Render updated list
-```
-
-Example task object:
-
-```javascript
-{
-    text: "Complete DBMS Assignment",
-    done: false
-}
-```
-
----
-
-## Delete Functionality
-
-When the Delete button is clicked, the selected task is removed from the task array.
-
-```text
-Select task
-    ↓
-Remove task
-    ↓
-Save updated array
-    ↓
-Render list again
-```
-
----
-
-## Clear Completed Functionality
-
-The Clear Completed feature removes every task where:
-
-```javascript
-task.done === true
-```
-
-The remaining active tasks are then saved and displayed.
-
----
-
-# 🔄 Application Workflow
-
-```text
-                ┌──────────────┐
-                │     START    │
-                └──────┬───────┘
-                       ↓
-              ┌─────────────────┐
-              │ Open index.html │
-              └────────┬────────┘
-                       ↓
-              ┌─────────────────┐
-              │ Load LocalStorage│
-              └────────┬────────┘
-                       ↓
-              ┌─────────────────┐
-              │ Display Tasks   │
-              └────────┬────────┘
-                       ↓
-              ┌─────────────────┐
-              │ Enter New Task  │
-              └────────┬────────┘
-                       ↓
-              ┌─────────────────┐
-              │ Add Task / Enter│
-              └────────┬────────┘
-                       ↓
-              ┌─────────────────┐
-              │ Save Task       │
-              └────────┬────────┘
-                       ↓
-              ┌─────────────────┐
-              │ Update UI       │
-              └────────┬────────┘
-                       ↓
-              ┌─────────────────┐
-              │ Manage Tasks    │
-              └─────────────────┘
-```
-
----
-
-# 🔐 Privacy
-
-The application does not transmit task information to any external server.
-
-All tasks are stored locally in the user's browser.
-
-### The application does not use:
-
-* ❌ Backend server
-* ❌ Cloud database
-* ❌ External API
-* ❌ User authentication
-* ❌ Server-side task storage
-
-Task information remains inside the browser's LocalStorage.
-
----
-
-# ⚡ Performance
-
-The project is intentionally lightweight.
-
-It uses only:
-
-```text
-HTML5
-CSS3
-Vanilla JavaScript
-```
-
-There are no heavy frontend frameworks or external dependencies.
-
-This results in:
-
-* Fast loading
-* Low resource usage
-* Simple deployment
-* Easy maintenance
-* Offline usability
-
----
-
-# 🌐 Browser Compatibility
-
-The application is designed for modern web browsers.
-
-Recommended browsers:
-
-* Google Chrome
-* Microsoft Edge
-* Mozilla Firefox
-* Safari
-* Opera
-
-The browser should support modern JavaScript and the LocalStorage API.
-
----
-
-# 📱 Responsive Behavior
-
-On desktop screens, the application appears as a centered card with a comfortable content width.
-
-On smaller devices:
-
-```text
-Desktop
-┌─────────────────────────────┐
-│        TODO LIST             │
-│  ┌──────────────┐ ┌───────┐ │
-│  │ Enter Task   │ │  Add  │ │
-│  └──────────────┘ └───────┘ │
-└─────────────────────────────┘
-```
-
-The layout automatically adjusts for mobile screens.
-
----
-
-# 🎓 Learning Objectives
-
-This project demonstrates several important web-development concepts.
-
-### HTML
-
-* Semantic HTML structure
-* Forms and input elements
-* Buttons
-* Lists
-* Page organization
-
-### CSS
-
-* Flexbox
-* Responsive design
-* Media queries
-* Box shadows
-* Border radius
-* Hover effects
-* Modern UI design
-
-### JavaScript
-
-* Variables
-* Arrays
-* Objects
-* Functions
-* DOM manipulation
-* Event listeners
-* Conditional statements
-* Array filtering
-* JSON
+* HTML5
+* CSS3
+* Vanilla JavaScript
 * LocalStorage
+* Git & GitHub
+* Vercel
 
----
-
-# 🧪 Example Tasks
-
-Users can create tasks such as:
+## 📂 Project Structure
 
 ```text
-Complete DBMS Assignment
-Prepare FLA Notes
-Practice C++ Programming
-Complete OOP Notes
-Study Computer Architecture
-Submit College Assignment
-Work on College Project
-Prepare for Examination
-Learn JavaScript
-Upload Project to GitHub
+TODO-LIST/
+├── index.html
+├── style.css
+├── script.js
+└── README.md
 ```
 
----
+## 🚀 Run Locally
 
-# 🔮 Future Improvements
+```bash
+git clone https://github.com/irahulvashisth01/TODO-LIST.git
+cd TODO-LIST
+```
 
-The current version is a frontend-only application. It can be expanded into a full task-management platform.
+Then open `index.html` in your browser or use **VS Code + Live Server**.
 
-## 🔐 Authentication
+## 💾 How It Works
 
-Future versions could include:
+Tasks are stored in the browser using **LocalStorage**, so they remain available after refreshing the page.
 
-* User registration
-* Login
-* Logout
-* Password protection
-* User profiles
-* Personal task lists
+Main JavaScript functions:
 
----
+```text
+save()       → Save tasks
+render()     → Update UI
+addTask()    → Add task
+Delete       → Remove task
+Clear        → Remove completed tasks
+```
 
-## 📅 Advanced Task Management
+## 🔮 Future Improvements
 
-Possible features:
-
-* Due dates
-* Start dates
-* Task priorities
-* Categories
-* Tags
-* Recurring tasks
-* Task reminders
-* Subtasks
-* Task descriptions
-
----
-
-## 🔎 Search & Filtering
-
-The application could support:
-
-* Search tasks
-* Filter completed tasks
-* Filter pending tasks
-* Filter by priority
-* Filter by category
-* Sort by date
-* Sort alphabetically
-
----
-
-## 🎨 UI Enhancements
-
-Future UI improvements could include:
-
+* 👤 Login & user accounts
+* 📅 Due dates & reminders
+* ⭐ Priorities
+* 🏷️ Categories & tags
+* 🔎 Search & filters
 * 🌙 Dark mode
-* 🎨 Multiple themes
-* ✨ Advanced animations
-* 🖱️ Drag-and-drop task ordering
-* 📊 Progress bars
-* 📈 Productivity dashboard
-* 🔔 Notification system
+* ✨ Animations
+* 🖱️ Drag & drop
+* 📊 Progress tracking
+* ⚛️ React.js
+* 🟢 Node.js + Express
+* 🍃 MongoDB
+* 🐘 PostgreSQL
+* 🔥 Firebase
+
+## 📋 Project Info
+
+| Item       | Details          |
+| ---------- | ---------------- |
+| Developer  | Rahul Sharma     |
+| Version    | 1.0.0            |
+| Status     | ✅ Completed      |
+| Type       | Frontend Web App |
+| Storage    | LocalStorage     |
+| Deployment | Vercel           |
 
 ---
-
-# ☁️ Full-Stack Upgrade
-
-A future version could convert this project into a complete full-stack application.
-
-Possible architecture:
-
-```text
-Frontend
-   │
-   ▼
-React.js
-   │
-   ▼
-REST API
-   │
-   ▼
-Node.js + Express.js
-   │
-   ▼
-Database
-```
-
-Possible database technologies:
-
-```text
-MongoDB
-PostgreSQL
-Firebase
-```
-
----
-
-# 🚀 Possible Advanced Technology Stack
-
-For a professional version:
-
-| Layer           | Technology           |
-| --------------- | -------------------- |
-| Frontend        | React.js             |
-| Styling         | CSS / Tailwind CSS   |
-| Backend         | Node.js              |
-| API             | Express.js           |
-| Database        | MongoDB / PostgreSQL |
-| Authentication  | JWT                  |
-| Hosting         | Vercel / Render      |
-| Version Control | Git + GitHub         |
-
----
-
-# 📈 Future Full-Stack Features
-
-A complete version could provide:
-
-* 👤 Multiple users
-* 🔐 Secure authentication
-* ☁️ Cloud synchronization
-* 📱 Progressive Web App
-* 🔔 Browser notifications
-* 📅 Calendar integration
-* 📊 Productivity analytics
-* 🔄 Real-time synchronization
-* 🗂️ Task categories
-* ⭐ Priority management
-* 🏷️ Tags
-* 👥 Shared task lists
-
----
-
-# 📄 License
-
-This project is created for **educational and personal project purposes**.
-
-The source code can be modified and extended for learning, college submissions, and personal projects.
-
----
-
-# 👨‍💻 Developer Information
-
-**Developer:** Rahul Sharma
-
-```text
-TODO List
-Version 1.0.0
-Frontend Web Application
-Built with HTML5, CSS3 & JavaScript
-```
-
----
-
-# 📋 Project Summary
-
-| Property            | Details                        |
-| ------------------- | ------------------------------ |
-| **Project Name**    | TODO List                      |
-| **Developer**       | Rahul Sharma                   |
-| **Version**         | 1.0.0                          |
-| **Status**          | Completed                      |
-| **Project Type**    | Frontend Web Application       |
-| **Category**        | Productivity / Task Management |
-| **Frontend**        | HTML5, CSS3, JavaScript        |
-| **Database**        | LocalStorage                   |
-| **Backend**         | Not Required                   |
-| **Responsive**      | ✅ Yes                          |
-| **Offline Support** | ✅ Yes                          |
-| **Authentication**  | Not Required                   |
-| **External API**    | Not Required                   |
-| **Installation**    | Not Required                   |
-
----
-
-# 📊 Project Status
-
-```text
-Project: TODO List
-Version: 1.0.0
-Status: ✅ Completed
-Development Type: Frontend
-Storage: Browser LocalStorage
-Responsive: ✅
-Offline: ✅
-```
-
----
-
-# ⭐ Conclusion
-
-**TODO List — By Rahul Sharma** is a simple yet practical web application that demonstrates the fundamentals of frontend development using HTML5, CSS3, and Vanilla JavaScript.
-
-The project provides essential task-management functionality while maintaining a clean, responsive, and user-friendly interface.
-
-It also provides a strong foundation for future development into a complete full-stack productivity platform with authentication, cloud storage, reminders, analytics, and advanced task-management features.
-
----
-
-## ❤️ Developer Note
-
-Built with **HTML, CSS & JavaScript** by **Rahul Sharma**.
 
 > **Plan it. Do it. Complete it. 🚀**
 
----
-
-**© 2026 Rahul Sharma. All rights reserved.**
+**© 2026 Rahul Sharma**
