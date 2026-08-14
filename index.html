@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TODO List | Rahul Sharma</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <p class="eyebrow">RAHUL SHARMA</p>
+      <h1>My TODO List</h1>
+      <p class="subtitle">Plan it. Do it. Complete it. 🚀</p>
+    </header>
+
+    <section class="input-area">
+      <input id="taskInput" type="text" placeholder="Enter a task..." maxlength="120">
+      <button id="addBtn">Add Task</button>
+    </section>
+
+    <section class="toolbar">
+      <div class="stats">
+        <span id="total">0 tasks</span>
+        <span id="completed">0 completed</span>
+      </div>
+      <button id="clearCompleted" class="secondary">Clear Completed</button>
+    </section>
+
+    <ul id="taskList"></ul>
+    <p id="emptyState" class="empty">No tasks yet. Add your first task above!</p>
+
+    <footer>TODO List Project • By Rahul Sharma</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

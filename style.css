@@ -1,0 +1,60 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg, #eef2ff, #f8fafc);
+  color: #172033;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+}
+.app {
+  width: min(720px, 100%);
+  background: #fff;
+  border-radius: 24px;
+  padding: 34px;
+  box-shadow: 0 20px 60px rgba(30, 41, 59, .14);
+}
+header { text-align: center; margin-bottom: 28px; }
+.eyebrow { letter-spacing: 3px; font-weight: 800; font-size: 12px; color: #6366f1; }
+h1 { margin: 8px 0; font-size: clamp(32px, 7vw, 52px); }
+.subtitle { margin: 0; color: #64748b; }
+.input-area { display: flex; gap: 10px; }
+input {
+  flex: 1; border: 2px solid #e2e8f0; border-radius: 12px;
+  padding: 14px 16px; font-size: 16px; outline: none;
+}
+input:focus { border-color: #6366f1; }
+button {
+  border: 0; border-radius: 12px; padding: 13px 18px;
+  background: #4f46e5; color: white; font-weight: 700; cursor: pointer;
+}
+button:hover { filter: brightness(.95); }
+.secondary { background: #eef2ff; color: #4338ca; }
+.toolbar {
+  display: flex; justify-content: space-between; align-items: center;
+  gap: 12px; margin: 22px 0 14px; color: #64748b; font-size: 14px;
+}
+.stats { display: flex; gap: 14px; flex-wrap: wrap; }
+#taskList { list-style: none; padding: 0; margin: 0; }
+.task {
+  display: flex; align-items: center; gap: 12px;
+  padding: 15px 0; border-bottom: 1px solid #eef2f7;
+}
+.task input[type="checkbox"] { width: 19px; height: 19px; accent-color: #4f46e5; }
+.task-text { flex: 1; word-break: break-word; }
+.task.done .task-text { text-decoration: line-through; color: #94a3b8; }
+.delete {
+  background: #fee2e2; color: #b91c1c; padding: 8px 11px;
+}
+.empty { text-align: center; color: #94a3b8; padding: 30px 0; }
+footer { text-align: center; color: #94a3b8; font-size: 12px; margin-top: 26px; }
+
+@media (max-width: 560px) {
+  .app { padding: 24px 18px; }
+  .input-area { flex-direction: column; }
+  .toolbar { align-items: flex-start; flex-direction: column; }
+  .secondary { width: 100%; }
+}
